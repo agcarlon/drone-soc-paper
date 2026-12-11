@@ -1,0 +1,5 @@
+- Gas source localization uses continuous feedback and discrete Bayesian updates.
+- A Bellman fixed point accounts for repeated measurement cycles.
+- One-body and pairwise subproblems have 5 and 7 dimensions for any team size.
+- One-body planning uses less control effort than greedy information-gain control.
+- Pairwise planning raises success within 5 m from 71% to 93% in simulation.
