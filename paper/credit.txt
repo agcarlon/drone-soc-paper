@@ -1,0 +1,7 @@
+CRediT authorship contribution statement
+
+Achim Basermann — Conceptualization, Funding acquisition, Supervision.
+André Carlon — Conceptualization, Methodology, Software, Investigation, Formal analysis, Validation, Data curation, Visualization, Writing – original draft.
+Philipp Knechtges — Conceptualization, Supervision, Methodology, Validation, Project administration.
+Raúl Tempone — Conceptualization, Methodology, Formal analysis, Validation, Writing – original draft, Writing – review and editing, Supervision, Project administration, Resources, Funding acquisition.
+Felix Terhag — Conceptualization, Methodology, Software, Formal analysis, Validation, Writing – original draft.

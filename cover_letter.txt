@@ -1,0 +1,15 @@
+Dear Editors,
+
+On behalf of my coauthors, I am submitting our manuscript, “Scalable Multi-Agent Gas Source Localization via Continuous-Discrete Stochastic Optimal Control,” for consideration in Robotics and Autonomous Systems.
+
+The paper addresses how a team of drones can choose where to measure next while jointly estimating the location and emission rate of a gas source. Our method combines continuous feedback with Bayesian updates at discrete measurement times. It uses one-drone and two-drone planning problems whose dimensions stay fixed as the team grows.
+
+The simulation study quantifies the cost of coordinating the drones in pairs. In a three-drone scenario, pairwise planning increased the fraction of trials ending within 5 m of the source from 71% to 93% relative to one-body planning, with a roughly sixteenfold increase in median runtime. The study also compares the proposed controllers with patrol and greedy information-gain baselines, giving readers a basis for choosing a controller under different accuracy and computation budgets. This trade-off is relevant to the journal’s readership in autonomous robotic sensing and multi-robot control.
+
+A preprint is available on arXiv. The implementation, simulation records, and reproduction instructions are available in the versioned computational archive.
+
+Thank you for considering our manuscript.
+
+Best regards,
+André Carlon
+Corresponding author
